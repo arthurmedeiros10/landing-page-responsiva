@@ -1,0 +1,100 @@
+body {
+  background-color: #202020;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+header h1 {
+  font-family: Tahoma;
+  font-weight: 600;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: white;
+}
+
+header {
+  color: white;
+  background-color: #121212;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 10px 15px;
+}
+
+h2 {
+  font-family: Tahoma;
+  font-size: 1.8rem;
+  color: white;
+  margin-top: 40px;
+  margin-bottom: -15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: gray;
+}
+
+.produto {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  margin: 40px;
+  display: inline-block;
+  text-align: center;
+}
+
+.produto img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.contato {
+  font-family: Tahoma;
+}
+
+footer {
+  color: white;
+  text-align: center;
+  background-color: #202020;
+}
+
+.slogan {
+  color: white;
+  font-family: Tahoma;
+  margin: 50px;
+  margin-bottom: -1px;
+}
+
+button {
+  background-color: #202020;
+  color: white;
+  border-radius: 10px;
+  padding: 5px 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.número {
+  color: white;
+}
+
+.whatsapp {
+  margin-bottom: 30px;
+}
